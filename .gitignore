@@ -1,0 +1,20 @@
+# IDE / editor
+.idea/
+*.iml
+.vscode/
+
+# Android / Gradle
+.gradle/
+build/
+app/build/
+local.properties
+*.apk
+*.aab
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+
+# OS
+.DS_Store
