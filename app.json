@@ -1,0 +1,10 @@
+{
+  "expo": {
+    "name": "MindGuard",
+    "slug": "mindguard",
+    "version": "1.0.0",
+    "platforms": ["android"],
+    "android": { "package": "app.mindguard.daily", "allowBackup": false },
+    "plugins": ["expo-secure-store"]
+  }
+}
